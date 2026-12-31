@@ -1,7 +1,1 @@
-XR Rutas PWA
-
-Sube index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png a la raiz de un repositorio de GitHub. Settings > Pages > Deploy from a branch > main > /(root) > Save. Abre la URL HTTPS en Chrome Android y selecciona Instalar aplicacion / Anadir a pantalla de inicio.
-
-Los registros se guardan localmente en el navegador del dispositivo. GitHub Pages publica la aplicacion, pero no sincroniza tus datos personales. Haz copias JSON periodicas desde Ajustes.
-
-La version actual conserva la estructura y el almacenamiento local anteriores, incorpora tema negro/rojo configurable, calendario, comparacion de jornadas y metricas de rentabilidad. El verde y el rojo de los resultados se mantienen como colores semanticos.
+XR Rutas 2.0: PWA para GitHub Pages. Sube index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png a la raiz del repositorio. Para actualizar, reemplaza los archivos en el mismo repositorio y haz Commit + Push. Los datos se guardan localmente en el navegador; exporta copias JSON periodicamente. El PDF se genera desde Ver detalles mediante Imprimir / Guardar como PDF.
